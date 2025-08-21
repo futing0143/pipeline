@@ -1,0 +1,1 @@
+/cluster/home/futing/Project/GBM/HiC/00data/GBM/A172_mdg/A172_mdg.sh
